@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Login Page</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <section class="login-panel">
+      <div class="brand">
+        <h1>Secure Access</h1>
+        <p>Welcome back! Please sign in to continue.</p>
+      </div>
+
+      <form class="login-form" action="#" method="post">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="name@example.com" required />
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Enter your password" required />
+
+        <div class="form-row">
+          <label class="checkbox-label">
+            <input type="checkbox" name="remember" />
+            Remember me
+          </label>
+          <a class="forgot-link" href="#">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn-primary">Sign In</button>
+      </form>
+
+      <div class="note-line">
+        <span>New here?</span>
+        <a href="#">Create an account</a>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
